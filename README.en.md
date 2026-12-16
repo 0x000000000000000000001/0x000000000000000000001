@@ -21,24 +21,6 @@ I first gained experience through the lens of object-oriented programming (OOP),
 
 However, I am very aware of the technologies still at work today in the industry. This is actually what made me _Runtime-Agnostic_: what matters is no longer really this or that language, as such, but the **runtime** it brings with it, and that can be leveraged. In other words, I am **just as** interested in Go as I am in Rust, TypeScript/JavaScript, PHP, Roc, OCaml, Python... and it never ends! Every language has strengths and weaknesses: it is about activating strengths (e.g., resilience, speed, portability...) at the right time, in the right place. As **commonly** used languages, they have been tested and proven in the real world, and therefore serve as a perfect platform for executing programs. Hundreds of thousands of engineers have fixed bugs for them. Therefore, we can do the following: write code in another language, provided it is sufficiently abstract, in order to be completely free to express the most technical and scientific ideas possible, and then **compile** (i.e., transform the code) to all these languages. This gives us the best of both worlds: a language designed for its expressiveness, unlocking profound possibilities, coupled with the runtimes of field-tested, reliable, and efficient languages that execute the ideas expressed in the first.
 
----
-
-**Which language will be the fastest in ten years?** I can afford to find out in ten years.
-
-[![An imaginary race. Rust led yesterday, Go leads today and Foo could take the lead tomorrow. In the fourth lane, the PureScript camera keeps pace with Go.](assets/purescript-race.png)](https://github.com/0x000000000000000000001/typurs)
-
-In this imaginary race, **PureScript is the camera**. It follows whoever takes the lead. I love that position because I get to root for everyone.
-
-Every time I see a project being rewritten in Rust, I wonder **“What if we wrote it in PureScript and let the compiler write the Rust?”**
-
-I'm trying that with [**typurs**](https://github.com/0x000000000000000000001/typurs), my experimental rewrite of the TypeScript 7 compiler. Today, [purust](https://github.com/0x000000000000000000001/purust) translates my PureScript code into Rust. To try Go with [gopurs](https://github.com/0x000000000000000000001/gopurs), I'd need to port four native modules. The type checking rules would stay in PureScript.
-
-If both builds report the same errors and emit the same JavaScript on the same projects, **I can let the benchmarks decide**.
-
-And how long would it take the team to learn a new language? Even if AI could rewrite the entire compiler overnight, **would I wake up knowing that language too?**
-
----
-
 My philosophy is therefore **mesomorphic, hybrid**, much like our modern screens (i.e., liquid crystals): **solid**, precise, structured, concise, and verifiable (by the machine) primary language and code; but **liquid**, flexible, and adaptable runtime, secondary code, and languages, taking into account the needs, history, and legacy of a company.  
 
 Scalability, Reliability, Maintainability. This alloy is where my focus has been **polarized** for several years, designing systems that maximize these three properties **without compromise**. Whether it involves making modern ecosystems truly secure and scalable, targeting "legacy" servers without sacrificing modern safety, or pushing relational databases to their physical limits: my job is to respond very quickly to millions of requests per day (for customers as a whole), bug-free (for a single customer), with ease and velocity (for the technical team).
@@ -69,6 +51,28 @@ Its adoption curve looks like Haskell's: [organic](https://youtu.be/re96UgMk6GQ?
 Regarding AI, I've also had the opportunity to share my ideas on LinkedIn by engaging with peers. I believe one of the posts that best illustrates my conviction is this one:
 
 <img width="419" height="878" alt="Screenshot 2026-08-29 at 12 31 41" src="https://github.com/user-attachments/assets/fe108470-2bdb-470a-bace-a07171f641c2" />
+
+#### 🏛️ In practice: typurs
+
+The next time you see a project being rewritten in Rust, ask yourself: **“Could we write it in PureScript and let the compiler write the Rust?”**
+
+That is what I am testing with [**typurs**](https://github.com/0x000000000000000000001/typurs), an experimental rewrite of the TypeScript 7 compiler in PureScript that checks your TypeScript files and generates JavaScript. The goal is to see whether a PureScript rewrite can be just as practical as writing Rust by hand, and when it might even be preferable.
+
+Suppose AI could rewrite the entire project in a new language overnight. **Could your team confidently review a bug fix in that language the next morning?** Learning a new language and its tools takes time. We want the people who understand the code today to still be able to fix it tomorrow, even if we change the language it is translated into.
+
+**Which programming language will be the fastest in ten years?** We can afford to find out in ten years.
+
+Today, [purust](https://github.com/0x000000000000000000001/purust) translates my PureScript code into Rust, producing a standalone program that turns `.ts` files into `.js` files. To test a Go version with [gopurs](https://github.com/0x000000000000000000001/gopurs), I would only need to adapt four low-level modules (handling tasks like reading files or running work in parallel). Now imagine a new language called **Foo** takes the lead tomorrow: with a PureScript-to-Foo compiler and a few files for those same building blocks, the entire core of the program would be translated automatically, without rewriting its logic.
+
+Would that new version run faster? We would first check that it reports the exact same errors and produces the same JavaScript, then let the benchmarks decide.
+
+**Same rules. Same behavior. Same codebase.**
+
+[![An imaginary race. Go led yesterday, Rust leads today and Foo could take the lead tomorrow. In the fourth lane, the PureScript camera keeps pace with Rust.](assets/purescript-race.png)](https://github.com/0x000000000000000000001/typurs)
+
+In this imaginary race, Go led yesterday, Rust leads today and Foo could take the lead tomorrow. **PureScript is the camera**: it keeps pace with whoever is out in front.
+
+**And the best part? We get to root for everyone.** Every advance in Rust, Go, C, Zig, or a language nobody has invented yet can give the same PureScript code a faster, leaner or more portable way to run.
 
 ---
 
