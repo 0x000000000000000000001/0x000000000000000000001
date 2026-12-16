@@ -1,10 +1,10 @@
 🇬🇧 *Looking for the English version? [Click here](./README.en.md)*
 
-✍️ *100% humain, rédigé par moi-même, sans IA. Je pense ce que j'écris.*
+✍️ *J'ai rédigé [la version d'origine de ce profil](https://github.com/0x000000000000000000001/0x000000000000000000001/blob/6e5c9041c8362f99d65b59ed762c6657fd553425/README.md) moi-même, sans IA. Je pense ce que j'écris.*
 
-💻 *Je suis actuellement ouverts aux propositions d'entreprise (cofondation, CDI, freelance...)*
+💻 *Je suis actuellement ouvert aux propositions d'entreprise (cofondation, CDI, freelance...)*
 
-⚙️ *Je travaille activement sur deux compilateurs : PureScript-to-Go ([ici](https://github.com/0x000000000000000000001/gopurs)) & PureScript-to-Rust ([là](https://github.com/0x000000000000000000001/purust)). Votre aide est bienvenue.*
+⚙️ *Je développe [gopurs](https://github.com/0x000000000000000000001/gopurs) et [purust](https://github.com/0x000000000000000000001/purust) pour compiler du PureScript en Go et en Rust. Avec [typurs](https://github.com/0x000000000000000000001/typurs), je mets cette idée à l'épreuve sur le compilateur TypeScript. Votre aide est bienvenue.*
 
 ---
 
@@ -20,6 +20,24 @@ J'ai d'abord accumulé de l'expérience via le prisme de la programmation orient
 <br />
 
 Pour autant, je suis très conscient des technologies encore à l'œuvre aujourd'hui dans l'industrie. C'est d'ailleurs ce qui m'a rendu _Language-Agnostic_ : ce qui compte n'est plus véritablement tel ou tel langage, en tant que tel, mais le **runtime** qu'il embarque avec lui, et que l'on peut mettre à profit. Dit autrement, je m'intéresse **tout autant** à Go, qu'à Rust, qu'à TypeScript/JavaScript, PHP, Roc, OCaml, Python... et c'est sans fin ! Chaque langage a des forces et des faiblesses : il s'agit d'activer les forces (e.g. résilience, vitesse, portabilité...) au bon moment, au bon endroit. En tant que langages **couramment** utilisés, ils ont été testés et éprouvés au contact du réel, et servent donc de plateforme parfaite pour l'exécution des programmes. Des centaines de milliers d'ingénieurs ont résolu des bugs à leur sujet. On peut donc opérer la chose suivante : écrire le code dans un autre langage, pourvu que ce dernier soit suffisamment abstrait, afin d'être complètement libres d'exprimer les idées les plus techniques et scientifiques qui soient, et ensuite, **compiler** (i.e. transformer le code) vers tous ces langages. On obtient ainsi le meilleur des deux mondes : un langage pensé pour son expressivité, donnant de profondes possibilités, couplé aux runtimes de langages de terrain, fiables et efficaces, qui exécutent les idées exprimées dans le premier.
+
+---
+
+**Quel langage sera le plus rapide dans dix ans ?** Je peux me permettre d'attendre dix ans pour le savoir.
+
+[![Course imaginaire. Rust menait hier, Go mène aujourd'hui et Foo pourrait prendre la tête demain. Dans le quatrième couloir, la caméra PureScript reste à hauteur de Go.](assets/purescript-race.png)](https://github.com/0x000000000000000000001/typurs)
+
+Dans cette course imaginaire, **PureScript, c'est la caméra**. Elle suit celui qui est en tête. J'aime beaucoup cette position, parce qu'elle me permet d'encourager tout le monde.
+
+Chaque fois que je vois passer une réécriture en Rust, je me pose la même question. **Et si on écrivait le projet en PureScript et qu'on laissait le compilateur écrire le Rust ?**
+
+C'est l'expérience que je mène avec [**typurs**](https://github.com/0x000000000000000000001/typurs), une réécriture en cours du compilateur TypeScript 7. Aujourd'hui, [purust](https://github.com/0x000000000000000000001/purust) traduit mon code PureScript en Rust. Pour essayer Go avec [gopurs](https://github.com/0x000000000000000000001/gopurs), il me faudrait porter quatre modules natifs. Les règles de typage resteraient en PureScript.
+
+Si les deux versions signalent les mêmes erreurs et produisent le même JavaScript sur les mêmes projets, **je peux laisser les benchmarks trancher**.
+
+Et le temps d'apprentissage de l'équipe dans tout ça ? Même si une IA pouvait réécrire tout le compilateur dans un nouveau langage en une nuit, **est-ce qu'au réveil, moi aussi, j'aurais appris ce langage ?**
+
+---
 
 Ma philosophie est donc **mésomorphique, hybride**, à l'image de nos écrans modernes (i.e. à cristaux liquides) : langage primaire et code **solides**, précis, structurés, concis et vérifiables (par la machine) ; mais runtime, code et langages secondaires **liquides**, flexibles et adaptables, prenant en compte les besoins, l'historique et le legs d'une entreprise.  
 

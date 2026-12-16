@@ -1,10 +1,10 @@
 🇫🇷 *Vous cherchez la version française ? [Cliquez ici](./README.md)*
 
-✍️ *100% human, written by myself, without AI. I mean what I write.*
+✍️ *I wrote [the original version of this profile](https://github.com/0x000000000000000000001/0x000000000000000000001/blob/6e5c9041c8362f99d65b59ed762c6657fd553425/README.en.md) myself, without AI. I mean what I write.*
 
 💻 *I am currently open to business offers (co-founding, permanent contract, freelance...)*
 
-⚙️ *I am actively working on two compilers: PureScript-to-Go ([here](https://github.com/0x000000000000000000001/gopurs)) and PureScript-to-Rust ([here](https://github.com/0x000000000000000000001/purust)). Your help is welcome.*
+⚙️ *I'm building [gopurs](https://github.com/0x000000000000000000001/gopurs) and [purust](https://github.com/0x000000000000000000001/purust) to compile PureScript to Go and Rust. With [typurs](https://github.com/0x000000000000000000001/typurs), I'm putting that idea to the test on the TypeScript compiler. Your help is welcome.*
 
 ---
 
@@ -20,6 +20,24 @@ I first gained experience through the lens of object-oriented programming (OOP),
 <br />
 
 However, I am very aware of the technologies still at work today in the industry. This is actually what made me _Runtime-Agnostic_: what matters is no longer really this or that language, as such, but the **runtime** it brings with it, and that can be leveraged. In other words, I am **just as** interested in Go as I am in Rust, TypeScript/JavaScript, PHP, Roc, OCaml, Python... and it never ends! Every language has strengths and weaknesses: it is about activating strengths (e.g., resilience, speed, portability...) at the right time, in the right place. As **commonly** used languages, they have been tested and proven in the real world, and therefore serve as a perfect platform for executing programs. Hundreds of thousands of engineers have fixed bugs for them. Therefore, we can do the following: write code in another language, provided it is sufficiently abstract, in order to be completely free to express the most technical and scientific ideas possible, and then **compile** (i.e., transform the code) to all these languages. This gives us the best of both worlds: a language designed for its expressiveness, unlocking profound possibilities, coupled with the runtimes of field-tested, reliable, and efficient languages that execute the ideas expressed in the first.
+
+---
+
+**Which language will be the fastest in ten years?** I can afford to find out in ten years.
+
+[![An imaginary race. Rust led yesterday, Go leads today and Foo could take the lead tomorrow. In the fourth lane, the PureScript camera keeps pace with Go.](assets/purescript-race.png)](https://github.com/0x000000000000000000001/typurs)
+
+In this imaginary race, **PureScript is the camera**. It follows whoever takes the lead. I love that position because I get to root for everyone.
+
+Every time I see a project being rewritten in Rust, I wonder **“What if we wrote it in PureScript and let the compiler write the Rust?”**
+
+I'm trying that with [**typurs**](https://github.com/0x000000000000000000001/typurs), my experimental rewrite of the TypeScript 7 compiler. Today, [purust](https://github.com/0x000000000000000000001/purust) translates my PureScript code into Rust. To try Go with [gopurs](https://github.com/0x000000000000000000001/gopurs), I'd need to port four native modules. The type checking rules would stay in PureScript.
+
+If both builds report the same errors and emit the same JavaScript on the same projects, **I can let the benchmarks decide**.
+
+And how long would it take the team to learn a new language? Even if AI could rewrite the entire compiler overnight, **would I wake up knowing that language too?**
+
+---
 
 My philosophy is therefore **mesomorphic, hybrid**, much like our modern screens (i.e., liquid crystals): **solid**, precise, structured, concise, and verifiable (by the machine) primary language and code; but **liquid**, flexible, and adaptable runtime, secondary code, and languages, taking into account the needs, history, and legacy of a company.  
 
